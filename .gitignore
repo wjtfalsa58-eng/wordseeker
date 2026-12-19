@@ -1,0 +1,23 @@
+# assets / compiled output are not part of this repository
+project/game/audio/
+project/game/images/
+project/game/gui/
+project/game/fonts/
+project/game/cache/
+project/game/saves/
+project/game/libs/
+*.rpyc
+*.rpyb
+*.rpymc
+*.apk
+*.exe
+*.dll
+*.so
+*.dylib
+*.zip
+*.keystore
+*.jks
+__pycache__/
+*.log
+.DS_Store
+Thumbs.db

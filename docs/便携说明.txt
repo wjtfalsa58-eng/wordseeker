@@ -1,0 +1,14 @@
+﻿【便携版说明】
+
+把整个「WordSeeker」文件夹拷贝到另一台 Windows 10 / 11 电脑上，
+双击 WordSeeker.exe（或 启动游戏.bat）即可运行。
+
+注意：
+1. 不要只拷贝 exe。game、lib、renpy 三个文件夹必须和 exe 放在同一层。
+2. 不需要安装 Ren'Py，也不需要安装 Python。
+3. 存档保存在那台电脑的：
+   %APPDATA%\RenPy\DachengSummer-1
+   删除这个文件夹即可清空存档和结局收集。
+4. 整个文件夹约 381 MB，可以直接用 U 盘 / 移动硬盘拷贝。
+5. 如果 Windows 提示“已保护你的电脑”，点“更多信息 → 仍要运行”即可。
+6. 首次启动会先显示英语单词搜索软件，输入 wyxczh 进入主菜单。
